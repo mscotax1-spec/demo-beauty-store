@@ -1,0 +1,13 @@
+window.DEMO_DATA = {
+  products:[
+    {id:"10000000-0000-4000-8000-000000000001",name:"Soft Veil Compact",slug:"soft-veil-compact",category:"Makeup",description:"A sample pressed powder compact for a soft, everyday makeup finish. Sample listing; replace details before launch.",price:1450,compare_price:1750,stock:18,image:"atlas:0",featured:true,active:true},
+    {id:"10000000-0000-4000-8000-000000000002",name:"Rose Tint",slug:"rose-tint",category:"Makeup",description:"A sample rose-toned lip tint with a lightweight feel. Sample listing; replace details before launch.",price:990,compare_price:1190,stock:26,image:"atlas:1",featured:true,active:true},
+    {id:"10000000-0000-4000-8000-000000000003",name:"Dew Drop Face Serum",slug:"dew-drop-serum",category:"Skincare",description:"A sample face serum for your daily skincare ritual. Ingredients and usage must be supplied by the actual manufacturer.",price:1890,compare_price:null,stock:12,image:"atlas:2",featured:true,active:true},
+    {id:"10000000-0000-4000-8000-000000000004",name:"Cloud Cream",slug:"cloud-cream",category:"Skincare",description:"A sample facial moisturiser. Replace this listing with the actual ingredients, size and usage instructions.",price:1650,compare_price:1950,stock:17,image:"atlas:3",featured:true,active:true},
+    {id:"10000000-0000-4000-8000-000000000005",name:"Daily Sun Essential",slug:"daily-sun-essential",category:"Essentials",description:"A sample sunscreen-style product. Actual SPF, ingredients and directions must be verified before selling.",price:1350,compare_price:null,stock:20,image:"atlas:4",featured:false,active:true},
+    {id:"10000000-0000-4000-8000-000000000006",name:"Petal Blush",slug:"petal-blush",category:"Makeup",description:"A sample blush compact in a soft rose shade. Replace this listing with verified product information.",price:1250,compare_price:1500,stock:14,image:"atlas:5",featured:false,active:true}
+  ],
+  settings:{id:1,shipping_fee:250,free_shipping_at:5000,bank_enabled:true,bank_name:"Demo Bank (example only)",bank_title:"DEMO Beauty (example)",bank_account:"NOT A REAL ACCOUNT",contact_email:"",announcement:"Beauty delivered across Pakistan · Cash on delivery available",delivery_policy:"Demo policy: replace with your actual courier coverage, charges, delivery times and return/refund conditions before accepting real orders.",privacy_policy:"Demo policy: no real payments or real personal information should be entered. Replace with an accurate privacy notice and terms before launch.",customer_accounts_enabled:true,orders_enabled:false},
+  coupons:[{code:"WELCOME10",kind:"percent",amount:10,min_total:1000,active:true}],
+  orders:[]
+};
