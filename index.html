@@ -1,56 +1,580 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="AB GLOBE — discover makeup, skincare and everyday beauty essentials in Pakistan.">
-<meta name="theme-color" content="#fcf8f4"><title>AB GLOBE</title>
+<meta name="theme-color" content="#fcf8f4">
+<title>AB GLOBE</title>
+
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="admin.css">
-<script src="config.js" defer></script><script src="data.js" defer></script><script src="api.js" defer></script><script src="routes.js" defer></script><script src="store.js" defer></script><script src="admin.js" defer></script>
+
+<style>
+.wordmark {
+    font-size: 1.9rem;
+    letter-spacing: .015em;
+    line-height: 1;
+    min-width: 0;
+    white-space: nowrap;
+}
+
+@media (max-width: 650px) {
+    .wordmark {
+        font-size: 1.35rem;
+        min-width: 0;
+        padding-right: 2px;
+    }
+}
+</style>
+
+<script src="config.js" defer></script>
+<script src="data.js" defer></script>
+<script src="api.js" defer></script>
+<script src="routes.js" defer></script>
+<script src="store.js" defer></script>
+<script src="admin.js" defer></script>
+
 </head>
 <body>
+
 <a href="#main" class="skip-link">Skip to content</a>
+
 <div id="mode-banner" class="mode-banner" hidden></div>
-<div class="announcement" id="announcement">Beauty delivered across Pakistan · Cash on delivery available</div>
+
+<div class="announcement" id="announcement">
+    Beauty delivered across Pakistan · Cash on delivery available
+</div>
+
 <header class="site-header">
- <div class="header-content">
- <button id="menu-toggle" class="icon-button mobile-only" aria-label="Open menu">☰</button>
- <a href="#home" class="wordmark" aria-label="DEMO Beauty home">demo<span>.</span><small>BEAUTY</small></a>
- <nav id="nav" aria-label="Main navigation"><a href="#shop" data-nav="All">Shop all</a><a href="#shop/Makeup" data-nav="Makeup">Makeup</a><a href="#shop/Skincare" data-nav="Skincare">Skincare</a><a href="#shop/Essentials" data-nav="Essentials">Essentials</a></nav>
- <div class="header-actions">
- <button id="search-toggle" class="icon-button" aria-label="Search products"><span class="glyph search-icon"></span></button>
- <button id="account-toggle" class="icon-button" aria-label="My account"><span class="glyph person-icon"></span></button>
- <button id="wish-toggle" class="icon-button" aria-label="Wishlist"><span class="heart">♡</span><span id="wish-count" class="mini-count" hidden></span></button>
- <button id="bag-toggle" class="icon-button bag-button" aria-label="Shopping bag"><span class="glyph bag-icon"></span><span id="cart-count" class="mini-count">0</span></button>
- </div></div>
- <div id="search-panel" class="search-panel" hidden><label class="sr-only" for="search">Search products</label><input id="search" type="search" placeholder="Find your next beauty favourite…"><button class="button primary" id="search-button">Search</button></div>
+    <div class="header-content">
+
+        <button id="menu-toggle"
+                class="icon-button mobile-only"
+                aria-label="Open menu">☰</button>
+
+        <a href="#home"
+           class="wordmark"
+           aria-label="AB GLOBE home">AB GLOBE</a>
+
+        <nav id="nav" aria-label="Main navigation">
+            <a href="#shop" data-nav="All">Shop all</a>
+            <a href="#shop/Makeup" data-nav="Makeup">Makeup</a>
+            <a href="#shop/Skincare" data-nav="Skincare">Skincare</a>
+            <a href="#shop/Essentials" data-nav="Essentials">Essentials</a>
+        </nav>
+
+        <div class="header-actions">
+
+            <button id="search-toggle"
+                    class="icon-button"
+                    aria-label="Search products">
+                <span class="glyph search-icon"></span>
+            </button>
+
+            <button id="account-toggle"
+                    class="icon-button"
+                    aria-label="My account">
+                <span class="glyph person-icon"></span>
+            </button>
+
+            <button id="wish-toggle"
+                    class="icon-button"
+                    aria-label="Wishlist">
+                <span class="heart">♡</span>
+                <span id="wish-count"
+                      class="mini-count" hidden></span>
+            </button>
+
+            <button id="bag-toggle"
+                    class="icon-button bag-button"
+                    aria-label="Shopping bag">
+                <span class="glyph bag-icon"></span>
+                <span id="cart-count"
+                      class="mini-count">0</span>
+            </button>
+
+        </div>
+    </div>
+
+    <div id="search-panel" class="search-panel" hidden>
+
+        <label class="sr-only" for="search">
+            Search products
+        </label>
+
+        <input id="search"
+               type="search"
+               placeholder="Find your next beauty favourite…">
+
+        <button class="button primary" id="search-button">
+            Search
+        </button>
+
+    </div>
 </header>
+
 <main id="main" tabindex="-1">
- <section id="home" class="home">
-  <div class="hero">
-    <div class="hero-copy"><div class="eyebrow"><span></span> THE EVERYDAY BEAUTY EDIT</div><h1>Feel good.<br>Glow <em>your way.</em></h1><p>Discover beauty essentials you'll reach for every day, from soft makeup looks to a little skincare ritual.</p><a href="#shop" class="button primary hero-cta">Explore the collection <span aria-hidden="true">↗</span></a><div class="hero-foot"><span>●</span> Made for your routine, your style.</div></div>
-    <div class="hero-image" role="img" aria-label="Editorial photograph of sample cosmetics packaging"><div class="hero-photo atlas atlas-0"></div><div class="photo-caption"><small>THE BEAUTY SHELF</small><b>Little luxuries, every day.</b></div></div>
-  </div>
-  <div class="benefits"><div><span>✦</span><b>Curated beauty</b><small>Essentials for every routine</small></div><div><span>↗</span><b>Pakistan-wide delivery</b><small>Shipping to your doorstep</small></div><div><span>✓</span><b>Flexible payment</b><small>COD or bank transfer</small></div></div>
-  <section class="section category-section"><div class="section-heading"><div><p class="eyebrow">FIND YOUR FAVOURITES</p><h2>Shop by category</h2></div><a href="#shop" class="text-link">View everything ↗</a></div>
-   <div class="category-grid"><a class="category" href="#shop/Makeup"><div class="atlas atlas-1"></div><div class="category-label"><h3>Makeup</h3><span>Explore ↗</span></div></a><a class="category" href="#shop/Skincare"><div class="atlas atlas-2"></div><div class="category-label"><h3>Skincare</h3><span>Explore ↗</span></div></a><a class="category" href="#shop/Essentials"><div class="atlas atlas-4"></div><div class="category-label"><h3>Essentials</h3><span>Explore ↗</span></div></a></div>
-  </section>
-  <section class="section featured"><div class="section-heading"><div><p class="eyebrow">YOUR BEAUTY BAG STARTS HERE</p><h2>Discover the edit</h2></div><a href="#shop" class="text-link">Shop all ↗</a></div><div id="featured-grid" class="product-grid"></div></section>
-  <section class="brand-note"><p class="eyebrow">BEAUTY, SIMPLIFIED.</p><h2>Make your routine yours.</h2><p>From a hint of colour to the finishing touch, explore essentials that fit the way you get ready.</p><a href="#shop" class="button outline">Find your favourites</a></section>
- </section>
- <section id="shop" class="section shop-page" hidden><div class="breadcrumb"><a href="#home">Home</a> / Shop</div><div class="shop-title"><div><p class="eyebrow">DEMO BEAUTY</p><h1 id="shop-heading">Shop all</h1></div><p id="result-count" role="status"></p></div><div class="shop-controls"><div id="category-filters" class="filter-pills" aria-label="Product categories"></div><label class="sort-label">Sort by <select id="sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="name">Name: A–Z</option></select></label></div><div id="shop-grid" class="product-grid"></div></section>
- <section id="tracking" class="section narrow" hidden><div class="breadcrumb"><a href="#home">Home</a> / Track order</div><h1>Track your order</h1><p class="muted">Enter the private tracking code from your order confirmation. Keep this code safe.</p><form id="tracking-form" class="panel form-stack"><label>Tracking code<input name="code" required placeholder="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"></label><button class="button primary">Find my order</button><div id="tracking-result" role="status"></div></form></section>
+
+    <section id="home" class="home">
+
+        <div class="hero">
+
+            <div class="hero-copy">
+
+                <div class="eyebrow">
+                    <span></span>
+                    THE EVERYDAY BEAUTY EDIT
+                </div>
+
+                <h1>
+                    Feel good.<br>
+                    Glow <em>your way.</em>
+                </h1>
+
+                <p>
+                    Discover beauty essentials you'll reach for every day,
+                    from soft makeup looks to a little skincare ritual.
+                </p>
+
+                <a href="#shop" class="button primary hero-cta">
+                    Explore the collection
+                    <span aria-hidden="true">↗</span>
+                </a>
+
+                <div class="hero-foot">
+                    <span>●</span>
+                    Made for your routine, your style.
+                </div>
+
+            </div>
+
+            <div class="hero-image"
+                 role="img"
+                 aria-label="Editorial photograph of sample cosmetics packaging">
+
+                <div class="hero-photo atlas atlas-0"></div>
+
+                <div class="photo-caption">
+                    <small>THE BEAUTY SHELF</small>
+                    <b>Little luxuries, every day.</b>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="benefits">
+
+            <div>
+                <span>✦</span>
+                <b>Curated beauty</b>
+                <small>Essentials for every routine</small>
+            </div>
+
+            <div>
+                <span>↗</span>
+                <b>Pakistan-wide delivery</b>
+                <small>Shipping to your doorstep</small>
+            </div>
+
+            <div>
+                <span>✓</span>
+                <b>Flexible payment</b>
+                <small>COD or bank transfer</small>
+            </div>
+
+        </div>
+
+        <section class="section category-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">FIND YOUR FAVOURITES</p>
+                    <h2>Shop by category</h2>
+                </div>
+
+                <a href="#shop" class="text-link">
+                    View everything ↗
+                </a>
+            </div>
+
+            <div class="category-grid">
+
+                <a class="category" href="#shop/Makeup">
+                    <div class="atlas atlas-1"></div>
+                    <div class="category-label">
+                        <h3>Makeup</h3>
+                        <span>Explore ↗</span>
+                    </div>
+                </a>
+
+                <a class="category" href="#shop/Skincare">
+                    <div class="atlas atlas-2"></div>
+                    <div class="category-label">
+                        <h3>Skincare</h3>
+                        <span>Explore ↗</span>
+                    </div>
+                </a>
+
+                <a class="category" href="#shop/Essentials">
+                    <div class="atlas atlas-4"></div>
+                    <div class="category-label">
+                        <h3>Essentials</h3>
+                        <span>Explore ↗</span>
+                    </div>
+                </a>
+
+            </div>
+
+        </section>
+
+        <section class="section featured">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">
+                        YOUR BEAUTY BAG STARTS HERE
+                    </p>
+                    <h2>Discover the edit</h2>
+                </div>
+
+                <a href="#shop" class="text-link">
+                    Shop all ↗
+                </a>
+            </div>
+
+            <div id="featured-grid" class="product-grid"></div>
+
+        </section>
+
+        <section class="brand-note">
+
+            <p class="eyebrow">BEAUTY, SIMPLIFIED.</p>
+
+            <h2>Make your routine yours.</h2>
+
+            <p>
+                From a hint of colour to the finishing touch,
+                explore essentials that fit the way you get ready.
+            </p>
+
+            <a href="#shop" class="button outline">
+                Find your favourites
+            </a>
+
+        </section>
+
+    </section>
+
+    <section id="shop" class="section shop-page" hidden>
+
+        <div class="breadcrumb">
+            <a href="#home">Home</a> / Shop
+        </div>
+
+        <div class="shop-title">
+
+            <div>
+                <p class="eyebrow">AB GLOBE</p>
+                <h1 id="shop-heading">Shop all</h1>
+            </div>
+
+            <p id="result-count" role="status"></p>
+
+        </div>
+
+        <div class="shop-controls">
+
+            <div id="category-filters"
+                 class="filter-pills"
+                 aria-label="Product categories"></div>
+
+            <label class="sort-label">
+                Sort by
+
+                <select id="sort">
+                    <option value="featured">Featured</option>
+                    <option value="low">Price: low to high</option>
+                    <option value="high">Price: high to low</option>
+                    <option value="name">Name: A–Z</option>
+                </select>
+
+            </label>
+        </div>
+
+        <div id="shop-grid" class="product-grid"></div>
+
+    </section>
+
+    <section id="tracking" class="section narrow" hidden>
+
+        <div class="breadcrumb">
+            <a href="#home">Home</a> / Track order
+        </div>
+
+        <h1>Track your order</h1>
+
+        <p class="muted">
+            Enter the private tracking code from your order confirmation.
+            Keep this code safe.
+        </p>
+
+        <form id="tracking-form" class="panel form-stack">
+
+            <label>
+                Tracking code
+
+                <input name="code"
+                       required
+                       placeholder="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx">
+            </label>
+
+            <button class="button primary">
+                Find my order
+            </button>
+
+            <div id="tracking-result" role="status"></div>
+
+        </form>
+
+    </section>
+
 </main>
-<footer class="footer"><div class="footer-main"><div><a href="#home" class="wordmark footer-brand">demo<span>.</span><small>BEAUTY</small></a><p>Everyday beauty, on your terms.</p></div><div><b>Explore</b><a href="#shop">All products</a><a href="#shop/Makeup">Makeup</a><a href="#shop/Skincare">Skincare</a></div><div><b>Help</b><a href="#track">Track order</a><button class="link-button" data-policy="delivery">Delivery & returns</button><button class="link-button" data-policy="privacy">Privacy & terms</button><a id="contact-link" hidden>Contact us</a></div><div><b>Payment options</b><span>Cash on delivery</span><span>Bank transfer (manual)</span><small>Prices in Pakistani rupees (PKR)</small></div></div><div class="footer-bottom"><span>© <span id="year">2026</span> DEMO Beauty</span><a href="#admin">Store admin</a></div></footer>
+
+<footer class="footer">
+
+    <div class="footer-main">
+
+        <div>
+            <a href="#home" class="wordmark footer-brand">
+                AB GLOBE
+            </a>
+
+            <p>Everyday beauty, on your terms.</p>
+        </div>
+
+        <div>
+            <b>Explore</b>
+            <a href="#shop">All products</a>
+            <a href="#shop/Makeup">Makeup</a>
+            <a href="#shop/Skincare">Skincare</a>
+        </div>
+
+        <div>
+            <b>Help</b>
+
+            <a href="#track">Track order</a>
+
+            <button class="link-button" data-policy="delivery">
+                Delivery & returns
+            </button>
+
+            <button class="link-button" data-policy="privacy">
+                Privacy & terms
+            </button>
+
+            <a id="contact-link" hidden>Contact us</a>
+        </div>
+
+        <div>
+            <b>Payment options</b>
+            <span>Cash on delivery</span>
+            <span>Bank transfer (manual)</span>
+            <small>Prices in Pakistani rupees (PKR)</small>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <span>
+            © <span id="year">2026</span> AB GLOBE
+        </span>
+
+        <a href="#admin">Store admin</a>
+
+    </div>
+
+</footer>
+
 <div id="shade" class="shade" hidden></div>
-<aside id="drawer" class="drawer" aria-label="Shopping panel" hidden><div class="drawer-head"><h2 id="drawer-title">Your bag</h2><button class="icon-button close-panel" aria-label="Close panel">×</button></div><div id="drawer-body" class="drawer-body"></div></aside>
-<dialog id="modal" class="modal"><button class="icon-button modal-close" aria-label="Close dialog">×</button><div id="modal-body"></div></dialog>
-<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
-<noscript><div class="panel">Please enable JavaScript to use the store.</div></noscript>
+
+<aside id="drawer"
+       class="drawer"
+       aria-label="Shopping panel"
+       hidden>
+
+    <div class="drawer-head">
+
+        <h2 id="drawer-title">Your bag</h2>
+
+        <button class="icon-button close-panel"
+                aria-label="Close panel">×</button>
+
+    </div>
+
+    <div id="drawer-body" class="drawer-body"></div>
+
+</aside>
+
+<dialog id="modal" class="modal">
+
+    <button class="icon-button modal-close"
+            aria-label="Close dialog">×</button>
+
+    <div id="modal-body"></div>
+
+</dialog>
+
+<div id="toast"
+     class="toast"
+     role="status"
+     aria-live="polite"
+     hidden></div>
+
+<noscript>
+    <div class="panel">
+        Please enable JavaScript to use the store.
+    </div>
+</noscript>
+
 <template id="admin-template">
-<div id="admin-mode" class="mode-banner" hidden></div>
-<div id="login-shell" class="login-shell" hidden><a class="wordmark" href="#home">demo<span>.</span><small>BEAUTY</small></a><section class="panel login-panel"><h1>Store admin</h1><p class="muted">Sign in with your authorized admin account.</p><form id="login" class="form-stack"><label>Email<input name="email" type="email" required autocomplete="username"></label><label>Password<input name="password" type="password" required minlength="8" autocomplete="current-password"></label><div id="login-error" class="error" role="alert"></div><button class="button primary">Sign in</button></form><a href="#home" class="text-link">← Back to storefront</a></section></div>
-<div id="admin-shell" class="admin-shell" hidden><aside class="admin-sidebar"><a class="wordmark" href="#home">demo<span>.</span><small>BEAUTY</small></a><div class="admin-nav"><button data-view="overview" class="active">Overview</button><button data-view="products">Products</button><button data-view="orders">Orders</button><button data-view="coupons">Coupons</button><button data-view="settings">Settings</button></div><a class="button outline small" href="#home">View storefront ↗</a><button class="link-button" id="logout">Sign out</button></aside>
-<main class="admin-main"><header class="admin-header"><div><p class="eyebrow">STORE MANAGEMENT</p><h1 id="admin-heading">Overview</h1></div><button id="reload" class="button outline small">Refresh data</button></header><div id="admin-message" role="status"></div><div id="admin-content"></div></main></div>
-<dialog id="admin-modal" class="modal"><button id="admin-close" class="icon-button modal-close" aria-label="Close">×</button><div id="admin-modal-body"></div></dialog><div id="toast" class="toast" role="status" hidden></div></template>
-</body></html>
+
+    <div id="admin-mode" class="mode-banner" hidden></div>
+
+    <div id="login-shell" class="login-shell" hidden>
+
+        <a class="wordmark" href="#home">AB GLOBE</a>
+
+        <section class="panel login-panel">
+
+            <h1>Store admin</h1>
+
+            <p class="muted">
+                Sign in with your authorized admin account.
+            </p>
+
+            <form id="login" class="form-stack">
+
+                <label>
+                    Email
+
+                    <input name="email"
+                           type="email"
+                           required
+                           autocomplete="username">
+                </label>
+
+                <label>
+                    Password
+
+                    <input name="password"
+                           type="password"
+                           required
+                           minlength="8"
+                           autocomplete="current-password">
+                </label>
+
+                <div id="login-error"
+                     class="error"
+                     role="alert"></div>
+
+                <button class="button primary">
+                    Sign in
+                </button>
+
+            </form>
+
+            <a href="#home" class="text-link">
+                ← Back to storefront
+            </a>
+
+        </section>
+
+    </div>
+
+    <div id="admin-shell" class="admin-shell" hidden>
+
+        <aside class="admin-sidebar">
+
+            <a class="wordmark" href="#home">
+                AB GLOBE
+            </a>
+
+            <div class="admin-nav">
+
+                <button data-view="overview" class="active">
+                    Overview
+                </button>
+
+                <button data-view="products">
+                    Products
+                </button>
+
+                <button data-view="orders">
+                    Orders
+                </button>
+
+                <button data-view="coupons">
+                    Coupons
+                </button>
+
+                <button data-view="settings">
+                    Settings
+                </button>
+
+            </div>
+
+            <a class="button outline small" href="#home">
+                View storefront ↗
+            </a>
+
+            <button class="link-button" id="logout">
+                Sign out
+            </button>
+
+        </aside>
+
+        <main class="admin-main">
+
+            <header class="admin-header">
+
+                <div>
+                    <p class="eyebrow">STORE MANAGEMENT</p>
+                    <h1 id="admin-heading">Overview</h1>
+                </div>
+
+                <button id="reload" class="button outline small">
+                    Refresh data
+                </button>
+
+            </header>
+
+            <div id="admin-message" role="status"></div>
+
+            <div id="admin-content"></div>
+
+        </main>
+
+    </div>
+
+    <dialog id="admin-modal" class="modal">
+
+        <button id="admin-close"
+                class="icon-button modal-close"
+                aria-label="Close">×</button>
+
+        <div id="admin-modal-body"></div>
+
+    </dialog>
+
+    <div id="toast"
+         class="toast"
+         role="status"
+         hidden></div>
+
+</template>
+
+</body>
+</html>
