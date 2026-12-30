@@ -12,7 +12,7 @@
     document.body.replaceChildren(adminBody);
     document.body.classList.add("admin");
 
-    document.title = "AB GLOBE | Store Admin";
+    document.title = "AP GLOW | Store Admin";
   }
 
   // Other storefront hash routes do not reload.
